@@ -11,7 +11,7 @@ function draw() {
     let sum = 0;
     blobs.forEach(b => {
       const dist = Math.hypot(x-b.x, y-b.y);
-      if (dist > 0) sum += 200 / dist;
+      if (dist > 0) sum += b.r / dist;
     });
     if (sum > 1) {
       ctx.fillStyle = `hsl(${sum*20},100%,${Math.min(100, 50+sum*20)}%)`;
