@@ -6,7 +6,7 @@ window.addEventListener('resize', () => { W = c.width = innerWidth; H = c.height
 function draw() {
   ctx.fillStyle = '#000'; ctx.fillRect(0,0,W,H);
   t += 0.02;
-  blobs.forEach(b => { b.x += Math.sin(t)*2; b.y += Math.cos(t)*1.5; });
+  blobs.forEach((b, i) => { if(i !== 0) { b.x += Math.sin(t)*2; b.y += Math.cos(t)*1.5; } });
   for(let x=0; x<W; x+=4) for(let y=0; y<H; y+=4) {
     let sum = 0;
     blobs.forEach(b => {
