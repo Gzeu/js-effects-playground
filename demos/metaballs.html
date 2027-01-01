@@ -20,6 +20,6 @@ function draw() {
   }
   requestAnimationFrame(draw);
 }
-addEventListener('mousemove', e => { blobs[0].x = e.clientX; blobs[0].y = e.clientY; });
+addEventListener('mousemove', e => { blobs[0].x = e.clientX; blobs[0].y = e.clientY; }, { passive: true });
 draw();
 </script></body></html>
